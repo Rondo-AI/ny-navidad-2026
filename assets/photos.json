@@ -19,16 +19,6 @@
     "alt": "Carroll Gardens · Carroll Gardens Brooklyn December 2022 003",
     "local": true
   },
-  "coffey-park": {
-    "src": "assets/photos/coffey.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Coffey_Park_td_(2018-07-14)_16.jpg",
-    "credit": "Tdorante10",
-    "license": "CC BY-SA 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-    "caption": "Foto de referencia",
-    "alt": "El encendido de Coffey Park · Coffey Park td (2018-07-14) 16",
-    "local": true
-  },
   "dyker-heights": {
     "src": "assets/photos/dyker.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Dyker_Lights_(62317).jpg",
@@ -841,5 +831,14 @@
     "alt": "Entrada al sótano de Smalls Jazz Club.",
     "local": false,
     "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "carroll-park": {
+    "src": "assets/photos/carroll-park-poster.png",
+    "source": "https://www.friendsofcarrollpark.com/",
+    "credit": "Friends of Carroll Park · cartel facilitado para el viaje",
+    "alt": "Cartel del encendido en Carroll Park: viernes 4 de diciembre, 18:00, Robert Acito Park House",
+    "caption": "Cartel del evento · 4 diciembre 2026",
+    "license": "Cartel del organizador; derechos de su autor.",
+    "local": false
   }
 }
