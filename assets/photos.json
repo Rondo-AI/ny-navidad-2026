@@ -1,0 +1,845 @@
+{
+  "cobble-hill": {
+    "src": "assets/photos/cobble.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:206_-_224_Kane_Street_Brooklyn.jpg",
+    "credit": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Cobble Hill · 206 - 224 Kane Street Brooklyn",
+    "local": true
+  },
+  "carroll-gardens": {
+    "src": "assets/photos/carroll.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carroll_Gardens_Brooklyn_December_2022_003.jpg",
+    "credit": "Kidfly182",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Carroll Gardens · Carroll Gardens Brooklyn December 2022 003",
+    "local": true
+  },
+  "coffey-park": {
+    "src": "assets/photos/coffey.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffey_Park_td_(2018-07-14)_16.jpg",
+    "credit": "Tdorante10",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "El encendido de Coffey Park · Coffey Park td (2018-07-14) 16",
+    "local": true
+  },
+  "dyker-heights": {
+    "src": "assets/photos/dyker.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dyker_Lights_(62317).jpg",
+    "credit": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Dyker Heights · Dyker Lights (62317)",
+    "local": true
+  },
+  "farmacy": {
+    "src": "assets/photos/farmacy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Farmacy_and_Soda_Fountain_%E2%80%93_June_2025_%E2%80%93_by_MainlyTwelve.jpg",
+    "credit": "MainlyTwelve",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Brooklyn Farmacy · Brooklyn Farmacy and Soda Fountain – June 2025 – by MainlyTwelve",
+    "local": true
+  },
+  "warren-place": {
+    "src": "assets/photos/warren.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Warren_Place_snow_jeh.jpg",
+    "credit": "Jim.henderson",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "caption": "Foto de referencia",
+    "alt": "Warren Place Mews · Warren Place snow jeh",
+    "local": true
+  },
+  "bubbys": {
+    "src": "assets/photos/bubby.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bubby%27s_(53877702143).jpg",
+    "credit": "Eden, Janine and Jim from New York City",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "caption": "Foto de referencia",
+    "alt": "Bubby’s · Bubby's (53877702143)",
+    "local": true
+  },
+  "macys": {
+    "src": "assets/photos/macys.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Macy%27s_Believe_2021.jpg",
+    "credit": "Matthew Binebrink",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Macy’s Herald Square · Macy's Believe 2021",
+    "local": true
+  },
+  "bryant-park": {
+    "src": "assets/photos/bryant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bryant_Park_Winter_Village_(61329).jpg",
+    "credit": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Bryant Park · Winter Village · Bryant Park Winter Village (61329)",
+    "local": true
+  },
+  "nypl": {
+    "src": "assets/photos/nypl.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:NYC_Public_Library_Research_Room_Jan_2006-1-_3.jpg",
+    "credit": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "caption": "Foto de referencia",
+    "alt": "La biblioteca pública · NYC Public Library Research Room Jan 2006-1- 3",
+    "local": true
+  },
+  "grand-central": {
+    "src": "assets/photos/grand.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Central_Terminal_Main_Concourse_2019-10-03_20-02.jpg",
+    "credit": "Axel Tschentscher",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Grand Central Terminal · Grand Central Terminal Main Concourse 2019-10-03 20-02",
+    "local": true
+  },
+  "plaza": {
+    "src": "assets/photos/plaza.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Plaza_Hotel_New_York_January_2016.jpg",
+    "credit": "King of Hearts",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "The Plaza · Plaza Hotel New York January 2016",
+    "local": true
+  },
+  "bergdorf": {
+    "src": "assets/photos/bergdorf.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bergdorf_Goodman_(1).jpg",
+    "credit": "PortableNYCTours",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Bergdorf Goodman · Bergdorf Goodman (1)",
+    "local": true
+  },
+  "cartier": {
+    "src": "assets/photos/cartier.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cartier_Building_December_2024_002.jpg",
+    "credit": "Kidfly182",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "Foto de referencia",
+    "alt": "La mansión Cartier · Cartier Building December 2024 002",
+    "local": true
+  },
+  "lotte-palace": {
+    "src": "assets/photos/palace.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_at_Lotte_Palace_New_York_(50733450867).jpg",
+    "credit": "Anthony Quintano from Mount Laurel, United States",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "caption": "Foto de referencia",
+    "alt": "Lotte New York Palace · Christmas Tree at Lotte Palace New York (50733450867)",
+    "local": true
+  },
+  "st-patrick": {
+    "src": "assets/photos/patrick.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:St._Patrick%27s_Cathedral_Interior_001.jpg",
+    "credit": "Kidfly182",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "Foto de referencia",
+    "alt": "St. Patrick’s Cathedral · St. Patrick's Cathedral Interior 001",
+    "local": true
+  },
+  "fao": {
+    "src": "assets/photos/fao.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:FAO_Schwarz_Rockefeller_Center.jpg",
+    "credit": "Nielsoncaetanosalmeron",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "Foto de referencia",
+    "alt": "FAO Schwarz · FAO Schwarz Rockefeller Center",
+    "local": true
+  },
+  "rockefeller": {
+    "src": "assets/photos/rockefeller.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rockefeller_Center_Christmas_Tree,_2023-12-02.jpg",
+    "credit": "JJonahJackalope",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Rockefeller Center · Rockefeller Center Christmas Tree, 2023-12-02",
+    "local": true
+  },
+  "saks": {
+    "src": "assets/photos/saks.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saks_Fifth_Avenue_Christmas_Light_Show_Snowstorm_2020_(50732619583).jpg",
+    "credit": "Anthony Quintano from Mount Laurel, United States",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "caption": "Foto de referencia",
+    "alt": "Saks Fifth Avenue · Saks Fifth Avenue Christmas Light Show Snowstorm 2020 (50732619583)",
+    "local": true
+  },
+  "top-rock": {
+    "src": "assets/photos/rockefeller.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rockefeller_Center_Christmas_Tree,_2023-12-02.jpg",
+    "credit": "JJonahJackalope",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Referencia · Rockefeller Center",
+    "alt": "Rockefeller Center, complejo del mirador Top of the Rock",
+    "local": true
+  },
+  "tenement": {
+    "src": "assets/photos/tenement.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_Lower_East_Side_Tenement_Museum%E2%80%99s_landmark_tenement_building_at_97_Orchard_Street.jpg",
+    "credit": "Wally Gobetz",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "caption": "Foto de referencia",
+    "alt": "Tenement Museum · New York Lower East Side Tenement Museum’s landmark tenement building at 97 Orchard Street",
+    "local": true
+  },
+  "ald": {
+    "src": "assets/photos/ald.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aim%C3%A9_Leon_Dore_store_interior.jpg",
+    "credit": "Chive Cream Cheese",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Aimé Leon Dore · Aimé Leon Dore store interior",
+    "local": true
+  },
+  "west-village": {
+    "src": "assets/photos/village.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyde_House_17_Grove_Street.jpg",
+    "credit": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "West Village · Hyde House 17 Grove Street",
+    "local": true
+  },
+  "washington-square": {
+    "src": "assets/photos/washington.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Washington_Square_Arch_and_the_Empire_State_Building,_Greenwich_Village,_Manhattan,_New_York.jpg",
+    "credit": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Washington Square Park · Washington Square Arch and the Empire State Building, Greenwich Village, Manhattan, New York",
+    "local": true
+  },
+  "ralph-coffee": {
+    "src": "https://habituallychic.luxury/wp-content/uploads/2018/12/ralphs-coffee-ralph-lauren-nyc-habituallychic-003-1024x768.jpg",
+    "source": "https://www.habituallychic.luxury/2018/12/ralphs-coffee-now-open-uptown/",
+    "credit": "Heather Clawson / Habitually Chic",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Ralph’s Coffee en 888 Madison: banco verde, mesas pequeñas, espejo y oso vestido de barista. Referencia de 2018.",
+    "local": false
+  },
+  "ralph-mansion": {
+    "src": "assets/photos/ralph.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gertrude_Rhinelander_Waldo_House_867_Madison_Avenue.jpg",
+    "credit": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Ralph Lauren · Rhinelander Mansion · Gertrude Rhinelander Waldo House 867 Madison Avenue",
+    "local": true
+  },
+  "neue": {
+    "src": "assets/photos/neue.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Neue_Galerie,_New_York.jpg",
+    "credit": "Francesca.hyanna19",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Neue Galerie · The Neue Galerie, New York",
+    "local": true
+  },
+  "sabarsky": {
+    "src": "assets/photos/sabarsky.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cafe_Sabarsky_1057.JPG",
+    "credit": "Gryffindor",
+    "license": "Public domain",
+    "licenseURL": "https://commons.wikimedia.org/wiki/File:Cafe_Sabarsky_1057.JPG#Licensing",
+    "caption": "Foto de referencia",
+    "alt": "Café Sabarsky · Cafe Sabarsky 1057.JPG",
+    "local": true
+  },
+  "frick": {
+    "src": "assets/photos/frick.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York%2C_NY_-_Neo-Classical_-_Henry_Clay_Frick_Collection_%28Reception_Hall%29.jpg",
+    "credit": "Bmzuckerman",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "Foto de referencia",
+    "alt": "The Frick Collection · New York, NY - Neo-Classical - Henry Clay Frick Collection (Reception Hall)",
+    "local": true
+  },
+  "belvedere": {
+    "src": "assets/photos/belvedere.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Belvedere_Castle_and_Turtle_Pond,_Central_Park,_Manhattan,_New_York.jpg",
+    "credit": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Belvedere Castle · Belvedere Castle and Turtle Pond, Central Park, Manhattan, New York",
+    "local": true
+  },
+  "bow-bridge": {
+    "src": "assets/photos/bow.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bow_Bridge_panorama_Central_Park_(86746p).jpg",
+    "credit": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Bow Bridge · Bow Bridge panorama Central Park (86746p)",
+    "local": true
+  },
+  "bethesda": {
+    "src": "assets/photos/bethesda.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bethesda_Terrace_Arcade,_Central_Park,_New_York_City,_20231002_1841_1887.jpg",
+    "credit": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Bethesda Terrace · Bethesda Terrace Arcade, Central Park, New York City, 20231002 1841 1887",
+    "local": true
+  },
+  "the-mall": {
+    "src": "assets/photos/mall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Central_Park_Mall_in_the_snow.jpg",
+    "credit": "Rhockens",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "The Mall · The Central Park Mall in the snow",
+    "local": true
+  },
+  "gapstow": {
+    "src": "assets/photos/gapstow.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gapstow_bridge_of_central_park_in_november.jpg",
+    "credit": "Bryan Schorn",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Gapstow Bridge · Gapstow bridge of central park in november",
+    "local": true
+  },
+  "williams-sonoma": {
+    "src": "https://i.insider.com/65d8bad86080194819f9b652?auto=webp&format=jpeg&width=600",
+    "source": "https://www.businessinsider.com/williams-sonoma-shopping-review-experience-selection-prices-2024-2",
+    "credit": "Talia Lakritz / Business Insider",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Fachada de Williams Sonoma en The Shops at Columbus Circle, vista desde el atrio. Referencia de 2024.",
+    "local": false
+  },
+  "lincoln-center": {
+    "src": "assets/photos/lincoln.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:150919_003_Lincoln_Center_-_Revson_Fountain,_Koch_Theater,_Metropolitan_Opera_(21223352214).jpg",
+    "credit": "cultivar413 from Fallbrook, California",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "caption": "Foto de referencia",
+    "alt": "Lincoln Center · The High Low · 150919 003 Lincoln Center - Revson Fountain, Koch Theater, Metropolitan Opera (21223352214)",
+    "local": true
+  },
+  "rockettes": {
+    "src": "assets/photos/radio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Radio_City_Music_Hall_at_night_(2024)-L1006228.jpg",
+    "credit": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "The Rockettes · Radio City Music Hall at night (2024)-L1006228",
+    "local": true
+  },
+  "beekman": {
+    "src": "assets/photos/beekman.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_Court_Building.jpg",
+    "credit": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "The Beekman · The Bar Room · Temple Court Building",
+    "local": true
+  },
+  "seaport": {
+    "src": "assets/photos/seaport.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Street_Seaport_002.JPG",
+    "credit": "Gryffindor",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "caption": "Foto de referencia",
+    "alt": "South Street Seaport · South Street Seaport 002.JPG",
+    "local": true
+  },
+  "pier17": {
+    "src": "assets/photos/pier17.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:FDR_Drive_td_(2022-01-18)_011_-_Pier_17.jpg",
+    "credit": "Tdorante10",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Pier 17 · FDR Drive td (2022-01-18) 011 - Pier 17",
+    "local": true
+  },
+  "wall-street": {
+    "src": "assets/photos/wall.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Christmas_Tree_Snowstorm_2020_(50732619158).jpg",
+    "credit": "Anthony Quintano from Mount Laurel, United States",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+    "caption": "Foto de referencia",
+    "alt": "Wall Street y Federal Hall · New York Stock Exchange Christmas Tree Snowstorm 2020 (50732619158)",
+    "local": true
+  },
+  "oculus": {
+    "src": "assets/photos/oculus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oculus_(41323p).jpg",
+    "credit": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+    "caption": "Foto de referencia",
+    "alt": "Oculus · Oculus (41323p)",
+    "local": true
+  },
+  "fort-greene": {
+    "src": "assets/photos/fortgreene.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Greene_Park_by_David_Shankbone.jpg",
+    "credit": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} David Shankbone (1974–)",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "caption": "Foto de referencia",
+    "alt": "Fort Greene y Boerum Hill · Fort Greene Park by David Shankbone",
+    "local": true
+  },
+  "golden-diner": {
+    "src": "https://images.squarespace-cdn.com/content/v1/5b7f58991aef1d9ac2faf070/07c39e68-a048-4630-804c-0c8c133bc6a8/1_IMG_7446.jpeg",
+    "source": "https://www.goldendinerny.com/events-and-catering",
+    "credit": "Marcus Lloyd / Golden Diner",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Golden Diner · Interior real verificado visualmente: barra con taburetes verdes, pared de ladrillo, mesas junto a ventanales y lámparas.",
+    "local": false
+  },
+  "gotham": {
+    "src": "https://images.getbento.com/accounts/f7c671730c7c04c3d237a0ab44bcbf45/media/images/45511gbsc-BackSection-1800R_B03A3622.jpg?w=1200&fit=crop&auto=compress,format&cs=origin&crop=focalpoint&fp-x=0.5&fp-y=0.5",
+    "source": "https://www.gbsc.nyc/",
+    "credit": "Gotham Burger Social Club · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Gotham Burger Social Club · Foto de sección interior del restaurante, carrusel oficial. Archivo BackSection.",
+    "local": false
+  },
+  "kith": {
+    "src": "https://kith.com/cdn/shop/files/2_c752401a-1241-4553-9292-cf0492c8b9b0.jpg?v=1747336173&width=1200",
+    "source": "https://kith.com/pages/kith-manhattan",
+    "credit": "Kith · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Kith Manhattan · Fotografía del local de Manhattan en galería de reapertura oficial.",
+    "local": false
+  },
+  "noah": {
+    "src": "https://noahny.com/cdn/shop/files/Capture_0015.jpg?v=1695222659&width=1000",
+    "source": "https://noahny.com/pages/stores",
+    "credit": "Noah · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Escaparate de Noah en Nueva York.",
+    "local": false
+  },
+  "tombolo": {
+    "src": "https://tombolocompany.com/cdn/shop/files/Indoor.png?v=1675377473&width=1200",
+    "source": "https://tombolocompany.com/pages/visit-us",
+    "credit": "Tombolo Company · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Tombolo NYC Flagship · Interior del flagship 208 Mott Street. Alt oficial Interior of flagship; exterior también identificado en DOM.",
+    "local": false
+  },
+  "guild": {
+    "src": "https://romanandwilliams.com/cdn/shop/files/260219_Website_RWG_About_01.jpg?v=1771523523&width=1200",
+    "source": "https://romanandwilliams.com/pages/rwg-guild-shop-about",
+    "credit": "Roman and Williams Guild · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Interior y mobiliario de Roman and Williams Guild.",
+    "local": false
+  },
+  "ceres": {
+    "src": "https://ceresnyc.com/ceres/square-online/nduja.jpeg",
+    "source": "https://ceresnyc.com/",
+    "credit": "Ceres · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Plato de la marca",
+    "alt": "Nduja Pie de Ceres, una de sus pizzas enteras para compartir.",
+    "local": false
+  },
+  "los-tacos": {
+    "src": "https://images.getbento.com/accounts/510cbf777fe58cdd68961f978be1dd35/media/images/27525002OurFood.jpg?w=1200&fit=max&auto=compress,format&cs=origin",
+    "source": "https://www.lostacos1.com/",
+    "credit": "Los Tacos No. 1 · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Plato de la marca",
+    "alt": "Tacos de la marca Los Tacos No. 1; fotografía de su oferta gastronómica.",
+    "local": false
+  },
+  "leons": {
+    "src": "https://downtownny.com/wp-content/uploads/2025/08/082225_leons_2400x1600.jpeg?v=1755884365",
+    "source": "https://downtownny.com/news/leons-bagels-downtown/",
+    "credit": "Courtesy Leon's Bagels / Downtown Alliance",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Bagel del local · referencia",
+    "alt": "Leon's Bagels, John Street",
+    "local": false
+  },
+  "six-bells": {
+    "src": "https://www.thesixbells.com/cdn/shop/files/the-store-2_750x.jpg?v=1646873001",
+    "source": "https://www.thesixbells.com/pages/the-store",
+    "credit": "The Six Bells · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "The Six Bells",
+    "local": false
+  },
+  "ven-space": {
+    "src": "https://s.yimg.com/ny/api/res/1.2/COqkA0YHKzlGSvWCsYNpHg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDA7Y2Y9d2VicA--/https%3A/media.zenfs.com/en/wwd_409/46d6e1789422b15976ccec8fc575bad0",
+    "source": "https://www.yahoo.com/lifestyle/ven-space-brings-luxury-menswear-180925312.html",
+    "credit": "Jessi Frederick / Courtesy / WWD",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Interior de Ven Space, boutique de moda masculina, accesorios y objetos.",
+    "local": false
+  },
+  "square-diner": {
+    "src": "https://untappedcities.com/content/images/size/w1000/wp-content/uploads/2016/07/square-diner-untapped-cities-afinelyne.jpg",
+    "source": "https://www.untappedcities.com/a-look-at-the-square-diner-serving-tribeca-for-over-100-years/",
+    "credit": "AFineLyne / Untapped Cities",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Exterior azul y plateado de Square Diner en Tribeca, con terraza. Fotografía de 2016.",
+    "local": false
+  },
+  "commerce-inn": {
+    "src": "https://images.squarespace-cdn.com/content/v1/5f63798a017b5306a35ea1ba/1636410235988-NW4FIUZM6J8MONZ5OGG0/9B568DC9-198D-4107-820F-BEC53569D56D.jpg",
+    "source": "https://www.thecommerceinn.com/",
+    "credit": "The Commerce Inn · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Cozy nook at The Commerce Inn",
+    "local": false
+  },
+  "little-owl": {
+    "src": "https://www.thelittleowlnyc.com/img/thumbs/gallery-interior.jpg",
+    "source": "https://www.thelittleowlnyc.com/",
+    "credit": "The Little Owl · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Little Owl dining room",
+    "local": false
+  },
+  "sant-ambroeus": {
+    "src": "https://www.santambroeus.com/cdn/shop/files/Screen_Shot_2026-03-20_at_11.28.53_AM.png?v=1774020661&width=2880",
+    "source": "https://www.santambroeus.com/pages/location-west-village",
+    "credit": "Sant Ambroeus West Village · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "a room with tables and chairs",
+    "local": false
+  },
+  "seventh-burger": {
+    "src": "https://7thstreetburger.com/media/pages/home/623be9a590-1781218184/burg-1600x-q80.webp",
+    "source": "https://www.7thstreetburger.com/",
+    "credit": "7th Street Burger · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Plato de la marca",
+    "alt": "7th Street Burger double cheeseburger with American cheese, pickles, grilled onions, and house sauce",
+    "local": false
+  },
+  "clinton-baking": {
+    "src": "https://clintonstreetbaking.com/img/hero-home.jpg",
+    "source": "https://clintonstreetbaking.com/",
+    "credit": "Clinton St. Baking Company · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Sunny Storefront image on Clinton Street in NYC. There are 6 people passing by, a tree, and a bike.",
+    "local": false
+  },
+  "levain": {
+    "src": "https://levainbakery.com/cdn/shop/files/location-upper-east-side-interior_image.jpg?v=1793140969&width=1080",
+    "source": "https://levainbakery.com/pages/upper-east-side",
+    "credit": "Levain Bakery · Upper East Side · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Upper East Side, NYC bakery photo",
+    "local": false
+  },
+  "chickfila": {
+    "src": "https://static.cfacdn.com/photos/restaurants/05579/large.jpg",
+    "source": "https://www.chick-fil-a.com/locations/ny/smith-livingston-in-line",
+    "credit": "Chick-fil-A · Downtown Brooklyn · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "OG image",
+    "local": false
+  },
+  "rigor-hill": {
+    "src": "https://images.squarespace-cdn.com/content/v1/6875826d6ca9895faa3f0980/1752541222833-W6S5KNK5TMDIL5YKNXX5/DSC09621.jpg",
+    "source": "https://www.rigorhillmarket.com/",
+    "credit": "Rigor Hill Market · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Person buying fresh produce at market",
+    "local": false
+  },
+  "court-bagels": {
+    "src": "https://vibe.filesafe.space/1778241144504054336/attachments/6b65df58-413b-4b02-8dea-5604ef5b9dd8.webp",
+    "source": "https://courtstreetbagels.com/",
+    "credit": "Court Street Bagels · imagen publicada en su web oficial · derechos reservados",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Fachada de Court Street Bagels, 181 Court Street. La web oficial identifica la foto como storefront in Cobble Hill.",
+    "local": false
+  },
+  "books-magic": {
+    "src": "https://bklyner.com/content/images/wp-content/uploads/2017/05/DSC_2665.jpg",
+    "source": "https://bklyner.com/magic-back-book-lovers/",
+    "credit": "Pamela Wong / BKLYNER · derechos reservados",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Fachada de Books Are Magic, 225 Smith Street; pie de foto y dirección explícitos en el reportaje de 2017.",
+    "local": false
+  },
+  "woods-grove": {
+    "src": "https://dhgf5mcbrms62.cloudfront.net/106087150/multi-location-CMAcCb/73gTfM3-200x200.jpg",
+    "source": "https://woodsgrove.com/",
+    "credit": "Woods Grove · imagen publicada en su web oficial · derechos reservados",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Interior de Woods Grove en Court Street, Brooklyn.",
+    "local": false
+  },
+  "yesterdays-news": {
+    "src": "https://www.yesterdaysnewsbk.com/images/about/Slideshow%20Photo%201.webp",
+    "source": "https://www.yesterdaysnewsbk.com/about",
+    "credit": "Yesterday's News · imagen publicada en su web oficial · derechos reservados",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Foto del comercio de 428 Court Street en la galería oficial The Shop.",
+    "local": false
+  },
+  "bode": {
+    "src": "https://bode.com/cdn/shop/files/bode-flagship-nyc-1_9a7ef912-464d-42bc-a5ab-24dc2387f515_329x263_crop_center@2x.jpg?v=1761343824",
+    "source": "https://bode.com/pages/bode-mens",
+    "credit": "Bode",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Fotografía oficial de la flagship de Hester Street, enlazada en la ficha exacta del local.",
+    "local": false
+  },
+  "khaite": {
+    "src": "https://media.architecturaldigest.com/photos/641208f8e17671195ac00f2a/16%3A9/w_1280%2Cc_limit/a.jpg?mbid=social_retweet",
+    "source": "https://www.architecturaldigest.com/story/fashion-week-design-moments-to-inspire-your-next-project",
+    "credit": "Eric Petschek / Architectural Digest",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Interior de Khaite en Mercer Street: hormigón gris, columnas, nichos y mesa central. Fotografía de 2023.",
+    "local": false
+  },
+  "buck-mason": {
+    "src": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/SoHo_Cover_0eddea48-b1ab-44d7-a261-0895ded44636.jpg?v=1753468694&format=webp&width=800&height=800",
+    "source": "https://www.buckmason.com/pages/our-stores",
+    "credit": "Buck Mason",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Interior de Buck Mason SoHo, con estantes y mesa de madera.",
+    "local": false
+  },
+  "drakes": {
+    "src": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/Untitled_design_-_2023-08-21T113418.462.png?v=1692614236",
+    "source": "https://us.drakes.com/pages/our-stores",
+    "credit": "Drake’s",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Imagen con texto alternativo Drake's New York City junto a la dirección de Canal Street.",
+    "local": false
+  },
+  "kith-women": {
+    "src": "https://kith.com/cdn/shop/files/KithWomen-Hero_16x6_78534b57-fc6a-4d50-9c7b-4be68bb499a7.jpg?v=1718053971&width=1920",
+    "source": "https://kith.com/pages/kith-women",
+    "credit": "Kith",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Hero oficial Location - Kith Women de la ficha específica de 644 Broadway, distinta de Kith Manhattan.",
+    "local": false
+  },
+  "aesop": {
+    "src": "https://www.aesop.ch/dw/image/v2/AAQP_PRD/on/demandware.static/-/Sites-aesop-continental-Library/default/dwd874fcfc/images/stores/Aesop_Nolita_III_Hero_Bleed_Desktop_2880x1620px.webp?sw=1155&sh=780&sm=cut&sfrm=jpg&q=70",
+    "source": "https://www.aesop.ch/en_CH/stores/us/ny/new-york/6118.html",
+    "credit": "Aesop",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Hero Nolita III obtenido del srcset de la ficha oficial de Nolita. Dominio regional suizo de Aesop, local de Nueva York.",
+    "local": false
+  },
+  "mezzrow": {
+    "src": "https://images.sideways.nyc/4eATktJIJnsTMScordR0Tg/mezzrow-3.jpg?auto=format&fit=crop&w=360",
+    "source": "https://sideways.nyc/discover/5DKYjwT0qjqCWVdexBM5hN/mezzrow",
+    "credit": "Manhattan Sideways",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Escenario de Mezzrow con piano cubierto, instrumentos, cortinas rojas y fotografías de jazz.",
+    "local": false
+  },
+  "msocial": {
+    "src": "https://images.getbento.com/accounts/d0ad97c7a0fd8a60633df4cb18c77436/media/images/28706Msocial-Patio-Day-3-SM.jpg?w=5400&fit=max&auto=compress,format&cs=origin",
+    "source": "https://www.beastandbutterfliesnyc.com/gallery/rooftop-terrace/",
+    "credit": "Beast & Butterflies / M Social Times Square",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Terraza oficial diurna y alternativa nocturna. URL obtenida del background-image de la galería Rooftop Terrace del propio establecimiento.",
+    "local": false
+  },
+  "todd-snyder": {
+    "src": "https://www.toddsnyder.com/cdn/shop/files/znySwdcU.jpg?v=1669756540&width=800",
+    "source": "https://www.toddsnyder.com/pages/todd-snyder-liquor-store",
+    "credit": "Todd Snyder",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Interior de Todd Snyder Liquor Store: paneles verde oliva, percheros, mesa y prendas.",
+    "local": false
+  },
+  "friedmans-herald": {
+    "src": "https://mgandcompany.com/wp-content/uploads/2025/04/mg-and-company-friedmans-herald-square-7.jpg",
+    "source": "https://mgandcompany.com/project/friedmans-herald-square/",
+    "credit": "Publicado por MG & Company, constructor del proyecto. Fotógrafo no identificado; derechos de sus titulares.",
+    "license": "Referencia externa · derechos de sus titulares",
+    "caption": "Foto de referencia · fachada",
+    "alt": "Rótulo de Friedman’s All Day frente a la fachada de su local de Herald Square.",
+    "local": false
+  },
+  "andrews": {
+    "src": "https://andrewsnycdiner.com/wp-content/uploads/2022/11/EOSR1706-1280x854.jpg",
+    "source": "https://andrewsnycdiner.com/",
+    "credit": "Publicado por Andrews NYC Diner; fotógrafo no identificado; derechos de sus titulares.",
+    "license": "Referencia externa · derechos de sus titulares",
+    "caption": "Foto de referencia · fachada",
+    "alt": "Fachada nocturna de Andrews NYC Diner con sus rótulos y terraza.",
+    "local": false
+  },
+  "sant-madison": {
+    "src": "https://www.santambroeus.com/cdn/shop/files/2048-2.jpg?v=1752007219&width=1200",
+    "source": "https://www.santambroeus.com/pages/location-madison-avenue",
+    "credit": "Publicado por Sant Ambroeus; fotógrafo no identificado; derechos de sus titulares.",
+    "license": "Referencia externa · derechos de sus titulares",
+    "caption": "Foto de referencia · interior",
+    "alt": "Interior de Sant Ambroeus Madison Avenue, con mostrador de pastelería, madera y lámparas.",
+    "local": false
+  },
+  "via-quadronno": {
+    "src": "https://www.viaquadronno.com/images/VQ_interior_5_1.jpg",
+    "source": "https://www.viaquadronno.com/",
+    "credit": "Publicado por Via Quadronno; fotógrafo no identificado; derechos de sus titulares.",
+    "license": "Referencia externa · derechos de sus titulares",
+    "caption": "Foto de referencia · interior",
+    "alt": "Interior de Via Quadronno, con barra de madera, vitrinas y mesas junto a la pared.",
+    "local": false
+  },
+  "lexington-candy": {
+    "src": "https://images.squarespace-cdn.com/content/v1/5c51b3aa297114a2b1e322c0/1548871744540-LAI9XT97AOAAR19AV43T/interior.jpg?format=1000w",
+    "source": "https://www.lexingtoncandyshop.com/",
+    "credit": "Publicado por Lexington Candy Shop; fotógrafo no identificado; derechos de sus titulares.",
+    "license": "Referencia externa · derechos de sus titulares",
+    "caption": "Foto de referencia · interior",
+    "alt": "Interior de Lexington Candy Shop con taburetes de barra, mesas y bancos verdes.",
+    "local": false
+  },
+  "juniors-brooklyn": {
+    "src": "https://www.juniorscheesecake.com/cdn/shop/files/Brooklyn.png?v=1750365777&width=900",
+    "source": "https://www.juniorscheesecake.com/pages/brooklyn",
+    "credit": "Publicado por Junior’s Cheesecake en la página oficial de Brooklyn. Fotógrafo no identificado; derechos de sus titulares.",
+    "license": "Referencia externa · derechos de sus titulares",
+    "caption": "Foto de referencia · fachada",
+    "alt": "Fachada en esquina de Junior’s Brooklyn al anochecer, con rótulos rojos y entrada iluminada.",
+    "local": false
+  },
+  "commerce-breakfast": {
+    "src": "https://images.squarespace-cdn.com/content/v1/5f63798a017b5306a35ea1ba/1636410235988-NW4FIUZM6J8MONZ5OGG0/9B568DC9-198D-4107-820F-BEC53569D56D.jpg",
+    "source": "https://www.thecommerceinn.com/",
+    "credit": "The Commerce Inn · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Cozy nook at The Commerce Inn",
+    "local": false
+  },
+  "burger-86": {
+    "src": "https://7thstreetburger.com/media/pages/home/623be9a590-1781218184/burg-1600x-q80.webp",
+    "source": "https://www.7thstreetburger.com/",
+    "credit": "7th Street Burger · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Plato de la marca",
+    "alt": "7th Street Burger double cheeseburger with American cheese, pickles, grilled onions, and house sauce",
+    "local": false
+  },
+  "clinton-dumbo": {
+    "src": "https://clintonstreetbaking.com/img/small/10.jpg",
+    "source": "https://clintonstreetbaking.com/",
+    "credit": "Clinton St. Baking Company · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Plato de la marca · no es una foto del puesto",
+    "alt": "Tortitas de arándanos con mantequilla de arce de Clinton St.",
+    "local": false
+  },
+  "monkey-breakfast": {
+    "src": "https://images.squarespace-cdn.com/content/v1/66f18d87f3ff0d749f1da0f0/a668d81f-f614-4351-ae34-c635d74fc9d1/dining-room-2.jpg",
+    "source": "https://www.nycmonkeybar.com/about",
+    "credit": "Monkey Bar · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Comedor de Monkey Bar.",
+    "local": false
+  },
+  "mimis-pizza": {
+    "src": "https://cdn.spotapps.co/spothopper/image/fetch/f_auto,q_auto:best,c_fit,h_1200/http://static.spotapps.co/spots/67/b3a73a92ec481682b76a96bbe4c3bb/:original",
+    "source": "https://mimispizza86.com/",
+    "credit": "Mimi’s Pizza · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Fotografía de referencia publicada por Mimi’s Pizza de la calle 86.",
+    "local": false
+  },
+  "village-vanguard": {
+    "src": "https://villagevanguard.com/wp-content/uploads/2024/11/IMG_2727-scaled.jpg",
+    "source": "https://villagevanguard.com/",
+    "credit": "Village Vanguard · web oficial",
+    "license": "Referencia externa · derechos de su autor",
+    "caption": "Foto de referencia",
+    "alt": "Rótulo de neón de Village Vanguard.",
+    "local": false
+  },
+  "smalls": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Smalls_Jazz_Club_(55380817821).jpg?width=600",
+    "source": "https://commons.wikimedia.org/wiki/File:Smalls_Jazz_Club_(55380817821).jpg",
+    "credit": "ajay_suresh · Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "caption": "Foto de referencia",
+    "alt": "Entrada al sótano de Smalls Jazz Club.",
+    "local": false,
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

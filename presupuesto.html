@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#263d33">
+<title>Presupuesto · Nueva York en Navidad</title>
+<meta name="description" content="Cinco días en Nueva York: Navidad, arquitectura, arte y mesas compartidas. Guía de viaje con mapas, fotografías, presupuestos y reservas pendientes.">
+<meta property="og:title" content="Nueva York en Navidad · 4–8 diciembre 2026">
+<meta property="og:description" content="Un cuaderno para descubrir la ciudad, sin prisa. Cinco días, mapas y lugares elegidos.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="assets/photos/rockefeller.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<script>document.documentElement.classList.add('js');</script>
+<script defer src="assets/data.js">
+</script>
+
+
+<script defer src="assets/app.js">
+</script>
+</head>
+<body class="reference-page"><div class="shell"><header class="masthead" id="cabecera">
+<a class="brand" href="index.html" aria-label="Nueva York, inicio">
+<span class="brand-monogram">NY</span>
+<span class="brand-title">Cuaderno<br>de invierno</span>
+</a>
+<nav class="top-links" aria-label="Navegación principal">
+<a href="index.html#itinerario">Los cinco días</a>
+<a href="presupuesto.html">Presupuesto</a>
+<a href="preparativos.html">Antes del viaje</a>
+<a href="ideas.html">Ideas guardadas</a>
+<a href="fuentes.html">Datos y fuentes</a>
+<a href="creditos.html">Fotografías</a>
+</nav>
+<button class="search-button js-only" id="open-search" aria-label="Buscar un lugar">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+<circle cx="10" cy="10" r="6.5"/>
+<path d="m15 15 6 6"/>
+</svg>Buscar</button>
+</header></div><main class="shell"><a class="back-link" href="index.html#itinerario">← Volver a los cinco días</a><section class="global-section" id="presupuesto">
+<div class="eyebrow chapter">La cuenta del viaje</div>
+<h1 class="global-title">Un presupuesto para decidir.</h1>
+<div class="paid-costs"><div><small>Vuelo · pagado / persona</small><strong>583 €</strong><span>Ida y vuelta · JFK</span></div><div><small>Alojamiento</small><strong>0 €</strong><span>Sin coste, confirmado</span></div><div><small>Traslados JFK</small><strong>23,50 $</strong><span>AirTrain + metro, ida y vuelta / persona</span></div></div><p class="global-lede">Gasto previsto en destino por adulto en dólares. El vuelo ya pagado se mantiene en euros, sin inventar un cambio de divisa. Las comidas incluyen una provisión de impuestos y propinas. Los planes alternativos solo se añaden si los eliges aquí.</p>
+<div class="budget-controls">
+<label>Patinaje · una sesión para todo el viaje<select id="skate-choice">
+<option value="none">Sin sumar · pendiente de elegir</option>
+<option value="sat">Bryant Park · sábado (+21–71 $ estimados)</option>
+<option value="mon">Bryant Park · lunes (+21–71 $ estimados)</option>
+<option value="wollman">Wollman · sábado (+28–60 $, según categoría y taquilla)</option>
+</select>
+</label>
+<label>Noche del lunes<select id="show-choice">
+<option value="none">Sin sumar · pendiente de elegir</option>
+<option value="lincoln">Lincoln Center · gratis (registro pendiente)</option>
+<option value="rockettes">Rockettes (+80–180 $ provisión)</option>
+</select>
+</label>
+</div>
+<p class="local-note" id="budget-conflict" role="status">Elige alternativas para comparar escenarios; esto no realiza reservas.</p>
+<div class="table-scroll">
+<table class="budget-table">
+<caption class="section-label">Presupuesto diario por adulto · USD</caption>
+<thead>
+<tr>
+<th>Día</th>
+<th>Comidas</th>
+<th>Visitas + jazz</th>
+<th>Metro + JFK</th>
+<th>Opcionales</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody><tr><td>Viernes 04</td><td class="numeric">43–67 $</td><td class="numeric">0 $</td><td class="numeric" data-transport="0">18 $</td><td class="numeric" data-extra="0">—</td><td class="numeric" data-budget-total="0">61–85 $</td></tr><tr><td>Sábado 05</td><td class="numeric">83–112 $</td><td class="numeric">0 $</td><td class="numeric" data-transport="1">9 $</td><td class="numeric" data-extra="1">—</td><td class="numeric" data-budget-total="1">92–121 $</td></tr><tr><td>Domingo 06</td><td class="numeric">89–152 $</td><td class="numeric">88–108 $</td><td class="numeric" data-transport="2">6–9 $</td><td class="numeric" data-extra="2">—</td><td class="numeric" data-budget-total="2">183–269 $</td></tr><tr><td>Lunes 07</td><td class="numeric">77–125 $</td><td class="numeric">58 $</td><td class="numeric" data-transport="3">6–9 $</td><td class="numeric" data-extra="3">—</td><td class="numeric" data-budget-total="3">141–192 $</td></tr><tr><td>Martes 08</td><td class="numeric">37–57 $</td><td class="numeric">0 $</td><td class="numeric" data-transport="4">18 $</td><td class="numeric" data-extra="4">—</td><td class="numeric" data-budget-total="4">55–75 $</td></tr><tr class="total-row">
+<td colspan="5">Los cinco días</td>
+<td class="numeric" id="budget-grand">532–742 $</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="budget-foot">
+<p>
+<strong>Qué está dentro.</strong> Tenement 33 $, Neue 28 $ y Frick 30 $ son tarifas oficiales de adulto revisadas. Jazz 55–75 $ es una provisión con una bebida; su precio y plazas siguen pendientes. Metro: 3 $ por viaje. Los días 4 y 8 incluyen además AirTrain 8,75 $ + metro 3 $ por sentido; total 23,50 $ ida y vuelta. Presupuesto conservador antes de descuentos de grupo o ahorro por tope OMNY.</p>
+<p>
+<strong>Qué va aparte.</strong> Compras, seguro, bebidas extra y opcionales sin seleccionar. El vuelo ya está pagado (583 € por persona) y el alojamiento cuesta 0 €. La suma del viaje se expresa como 583 € + gasto en destino en dólares; no se mezclan monedas.</p>
+</div>
+<details class="budget-detail">
+<summary>Ver cálculo de comidas, transporte y propinas</summary>
+<div class="archive-list"><div><strong>Viernes</strong><ul><li>Bagel: 15–22 $</li><li>Cena informal: 22–35 $</li><li>Café o bebida caliente: 6–10 $</li></ul></div><div><strong>Sábado</strong><ul><li>Friedman’s · propuesta de desayuno: 33–42 $</li><li>Los Tacos No. 1: 20–28 $</li><li>Gotham Burger: 24–32 $</li><li>Bebida / merienda: 6–10 $</li></ul></div><div><strong>Domingo</strong><ul><li>Golden Diner: 30–42 $</li><li>Ceres Pizza: 20–40 $</li><li>Chocolate caliente: 9–15 $</li><li>Cena sin decidir · provisión: 30–55 $</li></ul></div><div><strong>Lunes</strong><ul><li>Ralph’s Coffee: 12–20 $</li><li>Café Sabarsky: 40–60 $</li><li>Cena: 25–45 $</li></ul></div><div><strong>Martes</strong><ul><li>Leon’s Bagels: 14–22 $</li><li>Café en The Beekman: 10–16 $</li><li>Chick-fil-A: 13–19 $</li></ul></div></div>
+<p class="source-note">Restaurantes: provisión del impuesto de NYC (8,875 %) y 18–20 % de propina sobre la base; en mostrador, propina discrecional. Los rangos son dinero de bolsillo estimado, no una carta oficial ni una cuenta cobrada. El sábado usa Friedman’s solo como referencia, sin elección cerrada; el lunes conserva Sabarsky. Al elegir otra comida, sustituir ese importe por el rango de su ficha, sin sumar ambos. El domingo mantiene una provisión para cena sin hora ni restaurante. Metro local previsto por día: viernes 6 $, sábado 9 $, domingo 6–9 $, lunes 6–9 $, martes 6 $. Clinton DUMBO, Bubby’s o Commerce Inn pueden añadir un viaje de metro de 3 $. Los desayunos, comidas y clubes alternativos sustituyen el importe base; no se suman automáticamente en esta calculadora. Añadir 11,75 $ para JFK el viernes y 11,75 $ el martes, ya incluidos en la tabla. El metro usa una tarjeta/dispositivo por persona para el tope de 35 $ en 7 días; AirTrain va aparte. Este cálculo suma tarifas nominales y puede bajar al alcanzar ese tope. <a href="https://www.mta.info/fares-tolls/subway-bus" class="" target="_blank" rel="noopener noreferrer">MTA</a> · <a href="https://portal.311.nyc.gov/article/?kanumber=KA-01675" class="" target="_blank" rel="noopener noreferrer">Impuesto NYC</a></p>
+</details>
+<div class="decision-box"><strong>Billetes y descuentos.</strong> AirTrain publica tarifa de grupo: primer viajero 8,75 $, adicionales 4,50 $, hasta cinco personas con la misma tarjeta en cinco minutos. No se aplica por defecto a esta tabla por desconocer el tamaño del grupo. <a href="https://www.jfkairport.com/transportation/airtrain" target="_blank" rel="noopener noreferrer">Tarifas JFK ↗</a></div>
+<p class="local-note">El detalle y las condiciones de patinaje están en <a href="index.html#patinaje-sabado">sábado</a> y <a href="index.html#patinaje-lunes">lunes</a>.</p>
+</section>
+</main><footer class="footer shell" id="pie">
+<div class="footer-intro">
+<span class="footer-brand">New York, en Navidad.</span>
+<p>Un cuaderno de viaje · 4–8 diciembre 2026</p>
+</div>
+<nav class="footer-nav" aria-label="Navegación al pie">
+<a href="index.html#itinerario">Los cinco días</a>
+<a href="presupuesto.html">Presupuesto</a>
+<a href="preparativos.html">Antes del viaje</a>
+<a href="ideas.html">Ideas guardadas</a>
+<a href="fuentes.html">Datos y fuentes</a>
+<a href="creditos.html">Fotografías y créditos</a>
+</nav>
+<div class="footer-meta">
+<p>Guía independiente. Ninguna reserva realizada desde esta página.</p>
+<a class="back-to-top" href="#cabecera">Volver arriba ↑</a>
+</div>
+</footer>
+<dialog class="search-dialog" id="search-dialog">
+<div class="dialog-head">
+<span>Encuentra un lugar.</span>
+<button type="button" class="close-dialog" aria-label="Cerrar búsqueda">×</button>
+</div>
+<label class="eyebrow" for="search-input">Nombre, barrio o dirección</label>
+<input id="search-input" type="search" placeholder="Prueba «Williams Sonoma»" autocomplete="off">
+<ul class="search-results" id="search-results">
+</ul>
+</dialog>
+<div class="toast" id="toast" hidden role="status">
+</div>
+<noscript>
+<p class="shell">Para usar las funciones interactivas, activa JavaScript.</p>
+</noscript>
+</body>
+</html>

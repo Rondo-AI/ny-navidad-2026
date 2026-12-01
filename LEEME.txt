@@ -1,0 +1,127 @@
+NUEVA YORK EN NAVIDAD · EDICIÓN REVISADA
+4–8 de diciembre de 2026
+Revisión de contenido y funcionamiento: 30/11/2026
+
+ABRIR Y PUBLICAR
+Descomprime el paquete y abre index.html en un navegador moderno.
+Conserva todos los archivos y la carpeta assets juntos. Si tenías abierta
+la versión anterior, recarga la página para ver los cambios.
+Para publicar, sube el contenido de esta carpeta a un alojamiento estático.
+No requiere instalación, compilación, cuenta, claves ni servidor de aplicaciones.
+No se ha publicado ni subido la guía a un servicio externo.
+
+ORGANIZACIÓN
+index.html: los cinco días, agrupados por desayuno, mañana, comida, tarde,
+cena y noche cuando corresponde. Llegada y regreso tienen bloques adaptados.
+Cada día mantiene sus gestiones, mapa, presupuesto diario y alternativas.
+Los traslados aparecen debajo de todas las visitas: líneas y duración total
+a la vista, estaciones y sentido al desplegar cada trayecto.
+presupuesto.html: presupuesto general y comparación de gastos opcionales.
+preparativos.html: datos comunes y checklist general pendiente.
+ideas.html: «Ideas que no se pierden», referencias guardadas fuera del plan.
+fuentes.html: «Datos, márgenes y fuentes», criterios y datos prácticos.
+Todas las secciones están visibles en el header, sin menú desplegable;
+el footer mantiene los mismos accesos en columnas, también en móvil.
+creditos.html: fotografías, atribuciones y licencias.
+
+CAMBIOS DE ESTA EDICIÓN
+— Header con todas las secciones visibles y footer organizado en columnas.
+— Eliminadas las opciones de imprimir de toda la guía.
+— Transporte tiene el mismo formato de botón que el resto de accesos del día.
+— Los cinco mapas permiten acercar zonas del recorrido, con botones
+  independientes de los enlaces a rutas de Google Maps.
+— Sábado: Clinton DUMBO, Bubby’s, Commerce Inn, Monkey Bar y Friedman’s
+  por decidir. Vista del mapa con los cinco desayunos y Macy’s.
+— Domingo: Golden Diner o Clinton LES junto a Tenement en el mapa;
+  jazz por decidir entre Mezzrow, Smalls y Village Vanguard. Cena abierta.
+— Lunes: Mimi’s Pizza y 7th Street Burger como alternativas a Sabarsky.
+— Patinaje: sábado Bryant o Wollman; lunes solo Bryant. LeFrak y Gottesman
+  descartados por encaje en el recorrido. Precio final y sesiones pendientes.
+— Plan detallado agrupado en 25 bloques por momentos, con accesos directos.
+— Alternativas de desayuno, cena y espectáculo junto a su momento del día.
+— Transporte en lista compacta al final de las visitas, con líneas visibles
+  y duración total estimada; instrucciones completas desplegables.
+— Ideas guardadas y fuentes en páginas independientes.
+— Presupuesto y preparativos en páginas independientes.
+— Pendientes al inicio de cada día; patinaje dentro del sábado y del lunes.
+— Transporte en metro y andando, con estaciones, sentido, transbordos,
+  tiempos estimados y enlaces a rutas. Taxi fuera del plan base.
+— JFK confirmado en ambos sentidos: AirTrain por Howard Beach + metro A.
+— Vuelo pagado: 583 EUR por persona. Alojamiento: 0 EUR.
+— Woods Grove y Ven Space añadidos al recorrido principal del viernes.
+— Martes con Leon’s, Beekman, Seaport, Pier 17, Wall Street/Federal Hall
+  exterior y Oculus. Federal Hall publica cierre interior el martes.
+— Martes: metro de regreso hacia las 11:50, maletas 13:00, salida a JFK 13:15.
+— Williams Sonoma Columbus Circle se mantiene el lunes a las 17:20.
+
+MAPAS Y CONEXIÓN
+Los cinco mapas incluyen calles, parques y costas en archivos locales.
+Ya no solicitan imágenes al servidor de mapas que devolvía «Access blocked».
+Con JavaScript activo se puede ampliar, desplazar, abrir fichas y mostrar
+alternativas. Sin JavaScript se conserva un esquema y los enlaces de ruta.
+Los mapas son de orientación: las líneas discontinuas unen las paradas,
+no calculan el camino real ni muestran estado del tráfico o del metro.
+El martes se centra en Manhattan y tiene un acercamiento al regreso a
+Brooklyn. Viernes: tiendas y Coffey / Dyker. Sábado: mañana en Midtown /
+Quinta Avenida / cena en el LES. Domingo: museo / Nolita y SoHo / Village.
+Lunes: museos / parque / Columbus Circle. «Centrar recorrido» restaura
+la vista general. Los botones de zonas amplían el mapa dentro de la guía;
+los enlaces de debajo abren rutas externas en Google Maps.
+
+Texto, mapas, búsqueda, calculadora y fotografías locales funcionan sin red.
+Las fotos de referencia externas, las webs de los lugares y las rutas de
+Google Maps requieren Internet. No hay analítica ni cuenta de usuario.
+Las marcas del checklist se guardan en este navegador; no se sincronizan
+entre personas, no hacen compras y no confirman reservas.
+
+PRESUPUESTO
+Vuelo: 583 EUR por persona, pagado. Alojamiento: 0 EUR.
+Gasto base previsto en destino: aproximadamente 532–742 USD por adulto,
+incluidos metro y AirTrain en ambos sentidos. Opcionales sin seleccionar,
+compras, seguro y bebidas extra quedan aparte.
+El desayuno del sábado se calcula con Friedman’s como propuesta; el almuerzo
+del lunes conserva Sabarsky. Las otras comidas sustituyen estos importes.
+La cena del domingo mantiene una provisión sin lugar ni hora fijados.
+No se mezclan euros y dólares ni se inventa un tipo de cambio.
+
+JFK: tarifa individual oficial publicada 8,75 USD AirTrain + 3 USD metro
+= 11,75 USD por trayecto. El presupuesto usa tarifas nominales conservadoras.
+Puede bajar por el tope OMNY del metro o por descuento de grupo de AirTrain,
+cuyas condiciones se explican con enlace oficial en la página de presupuesto.
+
+HORAS Y PENDIENTES
+Las visitas usan hora de Nueva York (EST). La salida de ida 09:20 está en
+hora de Madrid (CET). Los horarios de vuelos proceden de lo facilitado.
+Las duraciones puerta a puerta y las colas son estimaciones, no información
+operativa en vivo. Revisar MTA y AirTrain antes de cada traslado.
+Terminales, entradas, cena y sesiones concretas siguen pendientes según
+los recuadros de cada día. La guía no ha realizado compras ni reservas.
+
+FOTOGRAFÍAS Y LICENCIAS
+82 fichas visuales. Se incluyen 44 archivos optimizados de Wikimedia;
+assets/photo-licenses.json conserva autores, fuentes, licencias y cambios.
+Las imágenes CC BY-SA conservan esa misma licencia.
+Otras fotos se enlazan desde los originales de los locales o medios citados;
+no se incluyen como copias locales ni se afirma licencia de reproducción.
+Si la publicación requiere imágenes propias o con licencia de reutilización,
+sustituye esas referencias o consigue autorización de sus titulares.
+Las fotos son de otras fechas y no acreditan decoración navideña de 2026.
+
+Mapas: calles y parques © colaboradores de OpenStreetMap, ODbL 1.0;
+costas NYC Department of City Planning / NYC Open Data.
+Fuentes y condiciones: assets/map-credits.txt.
+Datos derivados de calles y parques: assets/maps-source.geojson.
+Leaflet 1.9.4: licencia en assets/vendor/LEAFLET-LICENSE.txt.
+
+MANTENIMIENTO
+assets/style.css contiene el diseño; assets/app.js, las funciones.
+assets/data.js alimenta búsquedas y presupuestos; index.html contiene
+el texto visible. Si modificas horarios o importes después, mantén ambos
+coherentes. assets/maps-data.js contiene la cartografía local simplificada.
+No hace falta modificar nada para consultar o alojar esta versión.
+
+ACTUALIZACIÓN ACORDADA 30/11/2026
+Las opciones actuales son las de la web. Sábado: cinco desayunos en el mapa específico junto a Macy’s. Domingo: Clinton LES / Golden Diner junto a Tenement; jazz por decidir entre Mezzrow, Smalls y Village Vanguard. Lunes: Mimi’s y 7th Street Burger como alternativas de comida. Patinaje: sábado Bryant o Wollman; lunes solo Bryant. Gottesman y LeFrak descartados por encaje. Ninguna reserva realizada.
+
+PUBLICACIÓN EN GITHUB PAGES
+Subir el contenido de esta carpeta a la raíz de un repositorio exclusivo, con index.html y assets juntos. Activar Settings > Pages > Deploy from a branch > main > / (root). No mezclar con Rondo. Las siguientes actualizaciones en main publicarán automáticamente. No subir work/ ni la conversación.

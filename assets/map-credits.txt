@@ -1,0 +1,13 @@
+DATOS DE LOS MAPAS
+Calles y parques: © colaboradores de OpenStreetMap. ODbL 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Extracción puntual de datos vectoriales mediante Overpass: 30/11/2026.
+Datos derivados, redondeados y simplificados. Fuente de datos incluida en maps-source.geojson.
+No se han descargado ni se utilizan teselas del servidor de OpenStreetMap.
+
+Costas y límites: NYC Department of City Planning, Borough Boundaries (water areas excluded), versión 26c.
+https://data.cityofnewyork.us/City-Government/Borough-Boundaries/gthc-hcne
+https://www.nyc.gov/content/planning/pages/resources/datasets/borough-boundaries
+Geometría simplificada incluida en maps-data.js.
+Los mapas son de orientación; no calculan rutas, tiempo real ni accesibilidad.
