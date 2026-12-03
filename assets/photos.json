@@ -840,5 +840,23 @@
     "caption": "Cartel del evento · 4 diciembre 2026",
     "license": "Cartel del organizador; derechos de su autor.",
     "local": false
+  },
+  "rizzoli": {
+    "src": "https://www.rizzolibookstore.com/sites/rizzolibookstore.com/files/styles/home_rotation_wide/public/2023-08/home-slide-2-2.jpg?itok=QEBtYUXZ",
+    "source": "https://www.rizzolibookstore.com/",
+    "alt": "Interior de Rizzoli Bookstore",
+    "credit": "rizzoli · web oficial",
+    "license": "Derechos de su autor",
+    "caption": "Foto de referencia",
+    "local": false
+  },
+  "sunday-morning": {
+    "src": "https://static.wixstatic.com/media/ab4b29_91bb8a36e7cd4204998398186a393a83~mv2.jpg",
+    "source": "https://www.sundaymorningnyc.com/",
+    "alt": "Cinnamon rolls de Sunday Morning; referencia de producto, no del puesto de Macy’s",
+    "credit": "sunday-morning · web oficial",
+    "license": "Derechos de su autor",
+    "caption": "Foto de referencia",
+    "local": false
   }
 }
